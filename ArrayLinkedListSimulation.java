@@ -1,6 +1,6 @@
-// Prince MJ D. Canencia
-// BSIT 2B
-// September 3,2025
+// Ely Jay Labajo
+// BSIT 2A
+// September 9,2025
 
 public class ArrayLinkedListSimulation {
     private int[] elements = new int[5];
@@ -61,3 +61,29 @@ public class ArrayLinkedListSimulation {
         System.out.println("Pop: " + list.pop());
     }
 }
+
+// Current List: 10 20 
+// Current List: 10 20 30 
+// Current List: 10 20 30 40 
+// Current List: 10 20 30 40 50 
+
+// Peek: 10
+
+// Poll: 10
+// Current List: 20 30 40 50 
+
+// Pop: 50
+// Current List: 20 30 40 
+
+// Removing all:
+// Polled: 20
+// Current List: 30 40 
+// Polled: 30
+// Current List: 40 
+// Polled: 40
+// List is empty.
+
+// Testing empty:
+// Peek: -1
+// Poll: -1
+// Pop: -1
